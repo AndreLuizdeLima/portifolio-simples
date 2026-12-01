@@ -1,6 +1,6 @@
 # Andre Luiz de Lima · Consultoria e Tecnologia
 
-Website pessoal comercial em pt-BR, construído com React e Vite. Identidade em grafite/preto com monograma A.
+Website pessoal comercial em pt-BR, construído com React e Vite. Identidade clara em azul e branco com monograma A.
 
 ## Executar e validar
 
