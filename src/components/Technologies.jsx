@@ -2,10 +2,10 @@ import { technologyGroups } from '../data/technologies';
 
 export default function Technologies() {
   return (
-    <section className="technologies" id="tecnologias" aria-labelledby="technologies-title">
+    <section className="section technologies" id="tecnologias" aria-labelledby="technologies-title">
       <div className="section-heading">
         <div>
-          <p className="eyebrow">MINHA CAIXA DE FERRAMENTAS</p>
+          <p className="eyebrow">BASE TÉCNICA</p>
           <h2 id="technologies-title">Tecnologias & ferramentas<span className="accent">.</span></h2>
         </div>
         <span className="section-index" aria-hidden="true">/ 01</span>

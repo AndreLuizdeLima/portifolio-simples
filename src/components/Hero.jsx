@@ -1,26 +1,10 @@
 export default function Hero() {
-  return (
-<section className="hero" id="sobre" aria-labelledby="intro-title">
-                        <div className="intro">
-                <p className="eyebrow">
-                    <span className="dot" aria-hidden="true"></span> OLÁ, EU
-                    SOU O ANDRE
-                    <span className="greeting" aria-hidden="true">🖖</span>
-                </p>
-                <h1 id="intro-title">
-                    Andre Luiz<br />de Lima<span className="accent">.</span>
-                </h1>
-                <p className="intro-description">
-                    Tecnologia, desenvolvimento<br />e um pouco sobre
-                    mim.
-                </p>
-                <a
-                    className="button"
-                    href="mailto:andreluizjp2015@gmail.com"
-                    >Vamos conversar
-                    <span aria-hidden="true">↗</span></a
-                >
-            </div>
-        </section>
-  );
+  return <section className="hero" aria-labelledby="intro-title">
+    <div className="intro"><p className="eyebrow">CONSULTORIA E TECNOLOGIA</p>
+      <h1 id="intro-title">Clareza para decidir.<br /><span className="muted">Tecnologia para</span><br />fazer acontecer.</h1>
+      <p className="intro-description">Sou Andre Luiz de Lima. Conecto visão de negócio, dados e desenvolvimento de software para transformar desafios em soluções úteis.</p>
+      <div className="hero-actions"><a className="button" href="#contato">Conversar sobre um projeto</a><a className="text-link" href="#servicos">Conheça as soluções</a></div>
+    </div>
+    <div className="hero-aside" aria-label="Abordagem de trabalho"><span className="large-monogram" aria-hidden="true">A.</span><p>Entender o negócio.<br />Organizar o caminho.<br />Construir com propósito.</p><span className="aside-caption">Andre Luiz de Lima<br />Pato Branco · Paraná</span></div>
+  </section>;
 }

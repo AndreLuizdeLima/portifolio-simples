@@ -1,9 +1,3 @@
 export default function Footer() {
-  return (
-<footer>
-                    <span>Andre Luiz de Lima<span className="accent">.</span></span
-        ><span>Pato Branco · PR · Brasil</span
-        ><a href="#">Voltar ao topo ↑</a>
-    </footer>
-  );
+  return <footer><span>Andre Luiz de Lima<small>Consultoria e Tecnologia</small></span><span>Pato Branco · PR · Brasil</span><a href="#inicio">Voltar ao topo</a></footer>;
 }
