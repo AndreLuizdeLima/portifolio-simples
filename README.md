@@ -1,6 +1,6 @@
 # Andre Luiz de Lima · Consultoria e Tecnologia
 
-Website pessoal comercial em pt-BR, construído com React e Vite. Identidade clara em azul e branco com monograma A.
+Website pessoal comercial em pt-BR, construído com React, TypeScript e Vite. Identidade clara em azul e branco com monograma A.
 
 ## Executar e validar
 
@@ -9,6 +9,7 @@ Use Node.js 22.12+ e npm.
 ```bash
 npm ci
 npm run dev
+npm run typecheck
 npm run build
 npm run preview
 ```
@@ -18,7 +19,7 @@ O build gera `dist/` para hospedagem estática. Não há comando de lint configu
 ## Conteúdo e manutenção
 
 - `src/components/`: apresentação, serviços, projetos, sobre, valores, tecnologias e contatos.
-- `src/data/technologies.js`: tecnologias e URLs dos badges preservados.
+- `src/data/technologies.ts`: tecnologias e URLs dos badges preservados.
 - `src/styles.css`: identidade visual e layout responsivo.
 - `public/favicon.svg`: monograma A.; o favicon ICO anterior continua disponível.
 
