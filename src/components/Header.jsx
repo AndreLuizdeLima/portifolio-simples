@@ -1,19 +1,6 @@
 export default function Header() {
-  return (
-<header className="header">
-                    <a
-            className="wordmark"
-            href="#"
-            aria-label="Andre Luiz de Lima, início"
-            >andre<span>.</span></a
-        >
-        <nav aria-label="Navegação principal">
-            <a href="#sobre">Sobre</a>
-            <a href="#tecnologias">Tecnologias</a>
-            <a href="#contato"
-                >Contato <span aria-hidden="true">↗</span></a
-            >
-        </nav>
-    </header>
-  );
+  return <header className="header" id="inicio">
+    <a className="brand" href="#inicio" aria-label="Andre Luiz de Lima, início"><span className="wordmark">A.</span><span className="brand-name">Andre Luiz de Lima<small>Consultoria e Tecnologia</small></span></a>
+    <nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a className="nav-contact" href="#contato">Vamos conversar</a></nav>
+  </header>;
 }
